@@ -15,4 +15,4 @@ Currently the release process is manual (it would be nice to automate it).
 6. Create a pull request from your branch to `master`
 7. Assuming all is well with the PR, either:
     * do a fast-forward merge from the temporary release branch to `master` and push it and the release tag (`git checkout master && git merge --ff-only release_2_1_0 && git push origin master && git push origin 2.1.0`)
-    * click the green merge button (**don't** use "Squash and Merge" or "Rebase and merge") and tag the resulting merge commit on master with the version (eg: `git checkout master && git pull --ff-only origin && git tag 2.1.0 && git push origin 2.1.0`)
+    * click the green "Create merge commit" button (**don't** use "Squash and Merge" or "Rebase and merge") and tag the resulting merge commit on master with the version (eg: `git checkout master && git pull --ff-only origin && git tag 2.1.0 && git push origin 2.1.0`)
