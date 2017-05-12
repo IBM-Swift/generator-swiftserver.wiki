@@ -21,4 +21,4 @@ Currently the release process is manual (it would be nice to automate it).
 
     1. Ensure up-to-date working directory on `master` (eg: `git checkout master && git pull --ff-only origin`)
     2. Ensure a clean working directory (check `git clean -n` gives no output or `git status` declares "working directory clean")
-    3. npm publish
+    3. `npm publish`
