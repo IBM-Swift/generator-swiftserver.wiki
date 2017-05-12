@@ -17,3 +17,4 @@ Currently the release process is manual (it would be nice to automate it).
 8. Tag the resulting merge commit with the release version (eg: `git checkout master && git pull --ff-only origin && git tag 2.1.0 && git push origin 2.1.0`)
 9. Update the `develop` branch with the new commits (eg: `git fetch origin && git checkout develop && git merge --ff-only origin/master && git push origin develop`)
 10. Delete temporary release branch (you can use the button on the pull request, or the branches page); you may also want to clean up your local repository as well (eg: `git remote prune origin && git branch -d release_2_1_0`)
+11. Publish the release to npm (`git checkout master && npm publish`)
