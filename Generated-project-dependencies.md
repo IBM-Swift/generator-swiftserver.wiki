@@ -29,7 +29,7 @@
 * https://github.com/IBM-Swift/alert-notification-sdk.git @ `1.x` (Alert Notification)
 * `+` https://github.com/ibm-bluemix-mobile-services/bms-pushnotifications-serversdk-swift.git @ `0.5.x` (Push Notifications)
 
-## Version 2.2.0
+## Version 2.2.0, 2.3.0
 
 * https://github.com/IBM-Swift/Kitura.git @ `1.7.x`
 * https://github.com/IBM-Swift/HeliumLogger.git @ `1.7.x`
