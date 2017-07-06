@@ -9,6 +9,8 @@ General guidelines for developing generator-swiftserver:
 * Functions that return a `Promise` should not throw synchronous exceptions--limit the code outside the `Promise`
 * Prefer running some tests (eg `npm test`, `npm run testintfast`) before pushing your code to github
 * Follow the standard code style (https://standardjs.com/), this will be checked by test scripts
+* When writing commit messages, the following guidelines are desirable: https://chris.beams.io/posts/git-commit/
+* When merging pull requests follow the [[Feature Process]] and ensure the squash commit message correctly identifies the type of change for [standard-version](https://github.com/conventional-changelog/standard-version#commit-message-convention-at-a-glance) as per [[Commit format documentation]]
 
 ### Detail
 
