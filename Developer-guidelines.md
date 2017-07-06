@@ -19,7 +19,7 @@ The generator separates the concerns of prompting and writing the project betwee
 3. Other front-ends can directly drive the back-end logic (although, in practice the `app` generator can be used as a pass-through with the `--spec` option)
 4. The file writing logic is more easily unit tested
 
-Using the Yeoman memory filesystem allows has some benefits (there are some drawbacks as well):
+Using the Yeoman memory filesystem also has some benefits (there are some drawbacks as well):
 
 1. It has a conflict resolution system for when existing files are altered
 2. It will write a log message for each file written to disk with the status (create, overwrite, conflict, identical, force) and filename
