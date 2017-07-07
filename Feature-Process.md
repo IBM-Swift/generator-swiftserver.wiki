@@ -13,7 +13,7 @@ To begin developing a change:
 
 1. make a local clone of the repository (or update your `develop` branch to the latest commit, if you already have a clone)
 1. create a new local branch (based on `develop`) to work on (you can have more than one if you need to work on multiple changes concurrently)
-1. make changes and commits as necessary to your local branch (NOTE: when writing commit messages, the following guidelines are desirable: https://chris.beams.io/posts/git-commit/)
+1. make changes and commits as necessary to your local branch (NOTE: when writing commit messages, follow the [commit message format](https://github.com/IBM-Swift/generator-swiftserver/wiki/Commit-format-documentation); the following guidelines are also desirable: https://chris.beams.io/posts/git-commit/)
 1. when you are ready, push your branch to the repository (use the main repo if you are a contributor, otherwise you will need to push to your own fork)
 1. create a github pull request to the `develop` branch (note that, since `master` is the default branch, you will need to change the branch the pull request targets to do this)
 1. (optional) add at least one contributor as a reviewer, if you don't then someone will add a reviewer for you
