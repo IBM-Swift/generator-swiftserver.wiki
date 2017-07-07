@@ -1,3 +1,5 @@
+**We will deploy the automated release process soon, probably on the next release, this page will need a rewrite. For now, there is some detail in the [[Commit format documentation]] since the commit linter is already live and reviewing feature pull requests.**
+
 Currently the release process is manual (it would be nice to automate it).
 
 1. Create a new temporary branch from develop (eg: `git checkout develop && git checkout -b release_2_1_0`)
