@@ -26,7 +26,7 @@ BREAKING CHANGE: reason for the breaking change
 
 ## My pull request failed validation and linked me here
 
-To ensure each pull request, when merged, correctly identifies the category of change for [Semantic versioning](semver.org) we use the [standard-version](https://github.com/conventional-changelog/standard-version) module. This uses the **first line** of the commit message to determine whether the change is a **feature** or **bug fix**, and whether there is a **breaking change**.
+To ensure each pull request, when merged, correctly identifies the category of change for [Semantic versioning](semver.org) we use the [standard-version](https://github.com/conventional-changelog/standard-version) module. This uses the **first line** of the commit message to determine whether the change is a **feature** or **bug fix**, and the body for whether there is a **breaking change**.
 
 * If your pull request has only one commit, then ensure that the commit follows the [message format](#message-format).
 * If your pull request has multiple commits, then ensure the title of the pull request follows the [message format](#message-format).
