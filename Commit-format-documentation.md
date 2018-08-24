@@ -1,3 +1,5 @@
+The content here applies to all IBM-Swift, IBM-developer, and ARF yeoman generators.
+
 ## Message format
 
 **The message format is important for automatic release versioning and changelog generation**
